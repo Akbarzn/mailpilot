@@ -61,3 +61,6 @@ environment variable. No other setup needed.
 
 Next.js (App Router) + Tailwind CSS. LLM calls go through the Groq
 OpenAI-compatible API with plain `fetch` — no SDK, no database.
+
+## Live demo
+https://swift-delta-pjy7fu9.tmp.now
