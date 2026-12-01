@@ -63,4 +63,4 @@ Next.js (App Router) + Tailwind CSS. LLM calls go through the Groq
 OpenAI-compatible API with plain `fetch` — no SDK, no database.
 
 ## Live demo
-https://swift-delta-pjy7fu9-7gclktwju-akbarzns-projects.vercel.app
+https://swift-delta-pjy7fu9-akbarzns-projects.vercel.app
